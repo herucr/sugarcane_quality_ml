@@ -1,0 +1,5 @@
+scenario,predictive_champion,predictive_ba,efficient_alternative,efficient_ba,ba_gap,efficient_train_seconds,selection_rule
+E1,Random Forest,0.8180566801619433,Random Forest,0.8180566801619433,0.0,0.2988196999940555,"BA utama; alternatif efisien bila selisih BA <= 0,01"
+E2,Logistic Regression,0.7251752336448598,KNN,0.7205607476635514,0.004614485981308425,0.0009835000091697,"BA utama; alternatif efisien bila selisih BA <= 0,01"
+E3,DCN,0.858994708994709,Logistic Regression,0.8544973544973544,0.004497354497354555,0.0024335499911103,"BA utama; alternatif efisien bila selisih BA <= 0,01"
+E4,SVM,0.8241758241758241,SVM,0.8241758241758241,0.0,0.1245719000144163,"BA utama; alternatif efisien bila selisih BA <= 0,01"

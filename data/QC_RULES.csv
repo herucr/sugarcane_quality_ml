@@ -1,0 +1,7 @@
+variable,min,max,action,rationale
+Panjang,2,30,exclude,"Outside the operational scale of the dataset"
+Drata,1,6,exclude,"Outside the operational mean-diameter scale"
+Keliling,5,16,exclude,"Outside the operational circumference scale"
+Berat,0.1,20,exclude,"Outside the operational weight-derived scale"
+Brix,5,30,exclude,"Outside the operational Brix range"
+

@@ -1,0 +1,9 @@
+{
+  "seed": 20260801,
+  "bootstrap_reps": 20000,
+  "permutation_reps": 100000,
+  "test_unit": "paired test observations; clustered by No_Tebu",
+  "seed_handling": "correctness averaged across seeds within each model/sample; deterministic models have one prediction",
+  "primary_metric": "balanced accuracy",
+  "multiple_testing": "Holm within each scenario (6 champion comparisons)"
+}

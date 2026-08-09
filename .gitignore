@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.DS_Store
+Thumbs.db
+results/generated/
+figures/generated/
+*.log
+# Raw sugarcane data are not distributed publicly
+data/raw/*
+!data/raw/README.md

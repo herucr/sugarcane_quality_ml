@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-08-01T01:23:20.468284+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "cpu_count": 16,
+  "numpy": "2.4.3",
+  "pandas": "3.0.1",
+  "scikit_learn": "1.8.0",
+  "warmup": 5,
+  "inference_repeats": 100,
+  "data_sha256": "e2d8b5f5cc9abf09e4399e630ccd92213530cefe4469efa16ce52ee0d59a6a64",
+  "manifest_sha256": "fcf4a7c6a36ec6736c784553b4aa86d7fb2c989afefb235da525b0e5f3a9deee",
+  "tensorflow": "2.21.0",
+  "tf_gpu": "[]",
+  "pytorch": "2.10.0+cpu",
+  "torch_cuda": false
+}

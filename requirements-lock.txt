@@ -1,0 +1,11 @@
+# Versions recorded in the final experiment/runtime environment.
+# Use requirements.txt when these exact wheels are unavailable on your platform.
+numpy==2.4.3
+pandas==3.0.1
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+tensorflow==2.21.0
+torch==2.10.0
+pytorch-tabnet==4.1.0
+openpyxl==3.1.5
