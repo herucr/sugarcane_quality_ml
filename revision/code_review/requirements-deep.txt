@@ -1,0 +1,4 @@
+-r requirements.txt
+tensorflow==2.20.0
+torch==2.8.0
+pytorch-tabnet==4.1.0

@@ -1,0 +1,6 @@
+variable,unit,lower_inclusive,upper_inclusive,excluded_records
+Length,cm,2.0,30,4
+Mean diameter,cm,1.0,6,7
+Circumference,cm,5.0,16,5
+Weight per unit length,g/cm,0.1,20,2
+Brix,deg Bx,5.0,30,8

@@ -1,0 +1,6 @@
+stage,metrics,max_abs_diff,status
+information,210,1.1102230246251563e-16,PASS
+families,43,1.1102230246251563e-16,PASS
+robustness,75,1.1102230246251563e-16,PASS
+identity,15,1.1102230246251563e-16,PASS
+threshold16,15,8.326672684688674e-17,PASS

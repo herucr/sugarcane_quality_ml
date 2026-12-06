@@ -1,0 +1,11 @@
+Characteristic,Value
+Historical records,"1,889"
+Historical recorded IDs / code-prefix sequences,104 / 105
+Range-rule exclusions,26
+D1 retained observations / conservative groups,"1,863 / 103"
+15 °Bx: low / high,"563 / 1,300"
+16 °Bx: low / high,"791 / 1,072"
+Outer repetitions × folds,5 × 5
+Outer-test observations per fold,355–391
+Outer-test groups per fold,19–22
+Inner folds per outer-training set,3

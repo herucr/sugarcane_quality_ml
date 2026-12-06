@@ -1,0 +1,12 @@
+# Generated figure copies are not release artefacts.
+/publication/supplement/figure_source/figures/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+/runs*/
+/local_lock*/
+/checkpoints/
+/data/

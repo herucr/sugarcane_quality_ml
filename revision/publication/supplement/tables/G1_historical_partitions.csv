@@ -1,0 +1,3 @@
+Scenario,Partitioning unit,"Training,  (stalks)","Validation,  (stalks)","Test,  (stalks)",Test negative/positive
+E1,Internode,"1,341 (104)",335 (100),187 (90),57 / 130
+E2,Stalk,"1,346 (74)",337 (19),180 (11),54 / 126

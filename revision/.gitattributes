@@ -1,0 +1,2 @@
+# Preserve the exact archived bytes in revision/ (including mixed CSV line endings).
+* -text

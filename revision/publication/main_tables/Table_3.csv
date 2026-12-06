@@ -1,0 +1,9 @@
+Reduced model/policy,Reference,BA margin (pp),BA upper (pp),Sensitivity upper (pp),Specificity upper (pp),Decision
+ADD: fixed P,F,2.00,1.26,2.35,0.67,Within
+LR: fixed P,F,2.00,1.30,1.47,2.26,Within
+RF: fixed P,F,2.00,2.76,4.25,2.11,Inconclusive
+ADD: adaptive (primary),F,2.00,1.26,2.35,0.67,Within
+ADD: adaptive (1 pp),F,1.00,1.26,2.35,0.67,Inconclusive
+ADD: adaptive (3 pp),F,3.00,1.26,2.35,0.67,Within
+ADD: adaptive (5 pp),F,5.00,1.26,2.35,0.67,Within
+ADD: adaptive without R,M,2.00,0.36,1.71,0.79,Within
